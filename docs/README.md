@@ -1,4 +1,4 @@
-<h1 align="center">INSERT SOUL 🎮💀</h1>
+<h1 align="center">INSERT SOUL 💀</h1>
 
 <p align="center">
   Este é um projeto de jogo 2D desenvolvido em <strong>C</strong>, utilizando a biblioteca <strong>Raylib</strong>.
